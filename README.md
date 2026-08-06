@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:FFD700&height=180&section=header&text=AKM%20ISLAM&fontColor=FFD700&fontSize=55&fontAlignY=32&desc=part-time%20coder%20//%20full-time%20student&descAlignY=54&descSize=16&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1a1a1a,100:FFD700&height=180&section=header&text=AKM%20ISLAM&fontColor=FFD700&fontSize=55&fontAlignY=32&desc=99%20problems%2C%20and%20a%20semicolon%20is%20one&descAlignY=54&descSize=16&animation=fadeIn" width="100%" />
 
 <div align="center">
 
